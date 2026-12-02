@@ -167,6 +167,9 @@ DOMAIN-SUFFIX, cerebras.ai
 # AmpCode
 DOMAIN-SUFFIX, ampcode.com
 
+# SubQ
+DOMAIN-SUFFIX, subq.ai
+
 # > ------------------------------------------------------------
 # > https://ruleset.skk.moe/List/non_ip/ai.conf
 DOMAIN,robinfrontend-pa.googleapis.com
