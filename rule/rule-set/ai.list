@@ -1,8 +1,5 @@
 # vim: set ft=ini ts=4 sw=4
 
-# > ------------------------------------------------------------
-# > 自定义
-
 # WorkBuddy
 DOMAIN-SUFFIX, workbuddy.ai
 
@@ -63,17 +60,27 @@ DOMAIN, sora-cdn.oaistatic.com
 DOMAIN-SUFFIX, sora.com
 DOMAIN, videos.openai.com
 
-
-# Claude
+# > ------------------------------------------------------------
+# > Claude
 # https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/Claude/Claude.list
-DOMAIN-SUFFIX, anthropic.com
-DOMAIN-SUFFIX, claude.ai
-DOMAIN-SUFFIX, claude.com
-DOMAIN-SUFFIX, claude.dev
-DOMAIN-SUFFIX, claudemcpclient.com
-DOMAIN-SUFFIX, claudemcpcontent.com
 DOMAIN-SUFFIX, claudeusercontent.com
+DOMAIN-SUFFIX, claudestudio.co
+DOMAIN-SUFFIX, claudepages.dev
+DOMAIN-SUFFIX, claudemcpcontent.com
+DOMAIN-SUFFIX, claudemcpclient.com
+DOMAIN-SUFFIX, claudeacademy.com
+DOMAIN-SUFFIX, claude.site
+DOMAIN-SUFFIX, claude.new
+DOMAIN-SUFFIX, claude.dev
+DOMAIN-SUFFIX, claude.com
+DOMAIN-SUFFIX, claude.app
+DOMAIN-SUFFIX, claude.ai
 DOMAIN-SUFFIX, clau.de
+DOMAIN-SUFFIX, chatbotclaude.com
+DOMAIN-SUFFIX, antspace.dev
+DOMAIN-SUFFIX, anthropic.team
+DOMAIN-SUFFIX, anthropic.com
+DOMAIN-SUFFIX, ant.dev
 
 # CDN 和静态资源
 DOMAIN, servd-anthropic-website.b-cdn.net
@@ -100,7 +107,8 @@ IP-CIDR, 160.79.104.0/21, no-resolve
 IP-CIDR6, 2607:6bc0::/32, no-resolve
 IP-ASN, 399358, no-resolve
 
-# OpenRouter
+# > ------------------------------------------------------------
+# > OpenRouter
 DOMAIN-SUFFIX, openrouter.ai
 
 # Groq
